@@ -9,10 +9,15 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="app" id="app">
-        <header class="header">
-            <div class="header-left"><span class="logo">🏭</span><h1>ダミーデータ生成器</h1></div>
-            <button class="theme-btn" id="btn-theme">🌙</button>
+    <div class="app-container" id="app">
+        <header class="app-header">
+            <div class="header-left">
+                <h1>ダミーデータ生成器</h1>
+                <p class="header-sub">JSON/CSV/TSV/SQLの一括生成</p>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" id="btn-theme" title="テーマ切替">🌙</button>
+            </div>
         </header>
         <main class="main">
             <div class="left-col">
@@ -39,9 +44,9 @@
                         <div class="ctrl full"><label>テーブル名</label><input type="text" id="table-name" value="users"></div>
                     </div>
                     <div class="btn-row">
-                        <button class="gen-btn" id="btn-generate">🚀 生成する</button>
-                        <button class="sub-btn" id="btn-copy">📋 コピー</button>
-                        <button class="sub-btn" id="btn-download">💾 DL</button>
+                        <button class="primary-btn" id="btn-generate" style="flex:2">🚀 生成する</button>
+                        <button class="secondary-btn" id="btn-copy" style="flex:1">📋 コピー</button>
+                        <button class="secondary-btn" id="btn-download" style="flex:1">💾 DL</button>
                     </div>
                 </div>
                 <div class="preview-area">
